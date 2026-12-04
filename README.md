@@ -38,8 +38,8 @@ Günlük işleri kolaylaştıran, yerel (offline-first) çalışan masaüstü ar
 
 | Proje | Açıklama | Platform | İndir / İncele |
 | :--- | :--- | :--- | :--- |
-| **Quest Tracker** | Kendi düzenini kurmak ve günlük/haftalık/aylık işlerini yapmak isteyenlere. | Windows / Android | [itch.io](https://zero1237.itch.io/) • [Repo](#) |
-| **DnD Character Sheet** | DnD için tamamen özelleştirilebilir tünelleme destekli yerel sunucu. | Windows | [itch.io](https://zero1237.itch.io/) • [Repo](#) |
+| **Quest Tracker** | Kendi düzenini kurmak ve günlük/haftalık/aylık işlerini yapmak isteyenlere. | Windows / Android | [itch.io](https://zero1237.itch.io/quest-tracker) • [Repo](https://github.com/zero-core-1237/Quest-Tracker) |
+| **DnD Character Sheet** | DnD için tamamen özelleştirilebilir tünelleme destekli yerel sunucu. | Windows | WIP |
 
 ---
 
